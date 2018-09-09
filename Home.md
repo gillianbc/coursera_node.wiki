@@ -2,7 +2,7 @@
 
 Phew!  This course is taking me into all sorts of areas that I had no experience of before.  
 
-[What this course is about](https://www.coursera.org/learn/server-side-nodejs/home/info)
+[Click to view course description](https://www.coursera.org/learn/server-side-nodejs/home/info)
 
 For me to learn anything new in any depth, I find the following things very useful:
 * **The course is not free.**  It's not expensive, but it's not free.  I'm from Yorkshire and we don't like to waste money, so if I've paid for it, I am compelled to finish it, even if it's tough some days. 
